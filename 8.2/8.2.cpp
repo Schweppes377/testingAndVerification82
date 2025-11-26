@@ -153,7 +153,7 @@ int solveTSP(vector<vector<int>>& graph) {
 
 int main() {
     setlocale(LC_ALL, "Russian");
-
+    //111
     // ОШИБКА 5: Бесполезное условие
     if (true) {
         cout << "This always executes" << endl;
